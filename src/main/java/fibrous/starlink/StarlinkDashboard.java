@@ -126,9 +126,6 @@ public class StarlinkDashboard {
 		prevPOSTCodes = new ArrayList<>();
 		prevDisableCode = DisablementCode.UNKNOWN;
 		
-		client = new StarlinkClient();
-		updater = new DiagnosticsUpdater(this, 5000);
-		
 		mainFrame = new JFrame("Starlink Dashboard");
 		mainFrame.setDefaultCloseOperation(JFrame.HIDE_ON_CLOSE);
 		mainFrame.addWindowListener(new MainWindowListener(this));
@@ -226,6 +223,9 @@ public class StarlinkDashboard {
 		responseTextFrame.setVisible(false);
 		
 		mainFrame.setVisible(true);
+		
+		client = new StarlinkClient();
+		updater = new DiagnosticsUpdater(this, 5000);
 		
 		updaterThread = Thread.ofVirtual().start(updater);
 	}

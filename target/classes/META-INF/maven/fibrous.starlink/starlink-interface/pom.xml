@@ -11,22 +11,22 @@
     </properties>
 
     <dependencies>
-    <!--
+    
 		<dependency>
 	  		<groupId>io.grpc</groupId>
 	  		<artifactId>grpc-netty-shaded</artifactId>
 	  		<version>1.72.0</version>
 	  		<scope>runtime</scope>
 		</dependency>
-		-->
     
+    	<!--
 		<dependency>
 	  		<groupId>io.grpc</groupId>
 	  		<artifactId>grpc-netty</artifactId>
 	  		<version>1.60.0</version>
 	  		<scope>runtime</scope>
 		</dependency>
-		
+		-->
 		<dependency>
 	  		<groupId>io.grpc</groupId>
 	  		<artifactId>grpc-protobuf</artifactId>
