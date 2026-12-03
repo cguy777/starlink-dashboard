@@ -20,7 +20,7 @@ A compiled release, both as a JAR and a windows executable, is available if you 
 Dependencies are managed using Maven.
 The main package, fibrous.starlink, contains the application specific classes, with StarlinkDashboard being the main one.
 There is another package, fibrous.starlink.testing, that contains a test server that runs on port 9200 to test against and provides a simulated diagnostic response.
-When you perform mvn build, maven should automatically create the classes needed for the protobuf definition.
+When you perform "mvn compile", maven should automatically create the classes needed for the protobuf definition.
 I prefer Java 21, but it is not needed for this application.
 I believe this will run on Java 8 if you really want to.
 
